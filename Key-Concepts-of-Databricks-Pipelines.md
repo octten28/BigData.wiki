@@ -60,4 +60,3 @@ Databricks pipelines—especially those built with **Lakeflow Declarative Pipeli
 - **Performance**: Optimized runtime ensures fast execution and low latency.
 - **Governance**: Supports audit logging, lineage tracking, and integration with enterprise security tools.
 
-If you're building modular workflows or integrating audit logging into Azure Pipelines, [Databricks](https://docs.databricks.com/gcp/en/ldp/concepts) pipelines can be a powerful backbone for traceable, scalable data engineering. Want help designing one for a specific use case or platform?
