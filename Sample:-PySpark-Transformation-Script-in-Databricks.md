@@ -54,5 +54,3 @@ spark.sql("CREATE TABLE customers_cleaned USING DELTA LOCATION '/mnt/data/proces
 - Normalizes status values to uppercase categories
 - Filters out invalid rows (missing email)
 - Saves the result as a Delta table for downstream analytics
-
-Would you like a version tailored for streaming data, ML preprocessing, or integration with Azure Key Vault and audit logging? I can modularize it for your pipeline design.
