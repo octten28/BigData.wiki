@@ -32,5 +32,5 @@ Target | Final destination (e.g., dashboards, ML models, data warehouse)
 <li><strong>Traceability</strong>: Full audit trails and lineage for compliance.</li>
 </ul>
 <hr>
-<p>If you're planning to integrate audit logging or stored procedures into Azure Pipelines, Databricks pipelines offer a powerful backbone for modular, enterprise-grade data engineering. Want help designing one for a specific use case or platform?</p>
+<p></p>
 </body></html>
