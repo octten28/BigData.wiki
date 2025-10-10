@@ -1,4 +1,4 @@
-<html><head></head><body><p>Thanks for confirming! Here's a clear definition of a <strong>Databricks pipeline</strong>:</p>
+<html><head></head><body><p>Definition of a <strong>Databricks pipeline</strong>:</p>
 <hr>
 <h3>🧠 What Is a Databricks Pipeline?</h3>
 <p>A <strong>Databricks pipeline</strong> is a structured workflow used to automate the ingestion, transformation, and processing of data within the Databricks platform. It enables data engineers and developers to build scalable, modular, and traceable data workflows using Spark, SQL, Python, and other tools.</p>
