@@ -1,4 +1,4 @@
-modular and scalable Databricks template structure tailored for a GitHub repository that supports:
+Mmodular and scalable Databricks template structure tailored for a GitHub repository that supports:
 
 - 🧱 Three-layer architecture: **Raw**, **Staging**, **Curated**
 - 🌐 Multiple environments: **Dev**, **QA**, **Prod**
