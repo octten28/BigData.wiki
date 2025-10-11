@@ -4,7 +4,7 @@ Here’s a breakdown of the *common transformations per layer* in the Azure Meda
 
 ---
 
-### 🥉 Bronze Layer: Raw Ingestion
+###  Bronze Layer: Raw Ingestion
 **Purpose:** Capture raw, unfiltered data from various sources.
 
 **Common Transformations:**
@@ -19,7 +19,7 @@ Here’s a breakdown of the *common transformations per layer* in the Azure Meda
 
 ---
 
-### 🥈 Silver Layer: Cleansed and Validated
+###  Silver Layer: Cleansed and Validated
 **Purpose:** Refine and standardize data for downstream analytics.
 
 **Common Transformations:**
@@ -35,7 +35,7 @@ Here’s a breakdown of the *common transformations per layer* in the Azure Meda
 
 ---
 
-### 🥇 Gold Layer: Business-Ready Analytics
+###  Gold Layer: Business-Ready Analytics
 **Purpose:** Deliver curated, high-quality datasets for reporting, ML, and BI.
 
 **Common Transformations:**
@@ -51,7 +51,7 @@ Here’s a breakdown of the *common transformations per layer* in the Azure Meda
 
 ---
 
-### 🔁 Cross-Layer Practices
+###  Cross-Layer Practices
 - **Audit Logging:** Track transformations and lineage across layers.
 - **Versioning:** Maintain historical snapshots for reproducibility.
 - **CI/CD Pipelines:** Automate deployment and testing of transformations.
@@ -59,5 +59,3 @@ Here’s a breakdown of the *common transformations per layer* in the Azure Meda
 Sources: [[Microsoft Learn](https://learn.microsoft.com/en-us/azure/databricks/lakehouse/medallion)](https://learn.microsoft.com/en-us/azure/databricks/lakehouse/medallion), [[ProjectPro Guide](https://www.projectpro.io/article/azure-medallion-architecture/1159)](https://www.projectpro.io/article/azure-medallion-architecture/1159), [[ERStudio Blog](https://erstudio.com/blog/understanding-the-three-layers-of-medallion-architecture/)](https://[erstudio.com](https://erstudio.com/blog/understanding-the-three-layers-of-medallion-architecture/)/blog/understanding-the-three-layers-of-medallion-architecture/)
 
 ---
-
-Would you like a modular Terraform scaffold or CI/CD pipeline template that aligns with this architecture? I can also help you structure audit folders or documentation for recruiter visibility.
