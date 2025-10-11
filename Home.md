@@ -1,4 +1,4 @@
-Here’s a clean and modular **Welcome page** for your DevOps GitHub Wiki — designed to orient new readers, set expectations, and link out to key sections. You can name this page `Home.md` or `Welcome.md` and link it from your `_Sidebar.md`.
+DevOps GitHub Wiki — designed to orient new readers, set expectations, and link out to key sections. 
 
 ---
 
@@ -48,11 +48,3 @@ We believe in:
 - **Documentation as Code**: Docs evolve with the system — not after it.
 
 ---
-
-### 🙋 Need Help?
-
-If you're stuck or have suggestions, reach out via our [[Team Support Page](https://copilot.microsoft.com/chats/Team-Support)](Team-Support) or open an [[Issue](https://github.com/your-org/your-repo/issues)](https://github.com/your-org/your-repo/issues) in this repo.
-
----
-
-Would you like me to scaffold the linked pages like `Getting-Started`, `Setup-Guide`, or `Pipelines-Overview` next? I can also help you modularize this into a full `_Sidebar.md` if you’re building out the structure.
