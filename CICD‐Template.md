@@ -130,10 +130,10 @@ stages:
 ```markdown
 # Azure CI/CD Pipeline Template
 
-## 🔐 Key Vault Integration
+## Key Vault Integration
 Secrets are pulled securely using AzureKeyVault@2. Supports RBAC and audit logging.
 
-## 🧪 Audit Logging
+## Audit Logging
 Stored procedure `usp_LogDeploymentAudit` logs build ID and user identity for traceability.
 
 ##  Modular Stages
