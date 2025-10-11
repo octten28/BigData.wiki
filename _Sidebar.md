@@ -8,6 +8,7 @@
 - [[Big-Data]]
 - [[Fact-and-Dimension]]
 - [[Star-vs-Snowflake]]
+- [[Common Data File Formats]]
 
 ## CI/CD
 - [[CICD-Core-Features]]
