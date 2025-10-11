@@ -1,4 +1,4 @@
-<html><head></head><body><p>Absolutely, Modular breakdown of <strong>Azure CI/CD features and advantages</strong>, tailored for  enterprise-grade DevOps workflows and global mobility goals:</p>
+<html><head></head><body><p>Modular breakdown of <strong>Azure CI/CD features and advantages</strong>, tailored for  enterprise-grade DevOps workflows and global mobility goals:</p>
 <hr>
 <h2> Core Features of Azure CI/CD</h2>
 
