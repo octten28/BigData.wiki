@@ -58,7 +58,7 @@ databricks-template/
 
 ---
 
-## 🔧 Key Components Explained
+##  Key Components Explained
 
 ### 1. **Environment Isolation**
 Each environment (`dev`, `qa`, `prod`) has:
