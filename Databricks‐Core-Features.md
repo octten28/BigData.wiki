@@ -4,7 +4,7 @@ Here’s a breakdown of the **core features** and **key advantages** of Databric
 
 ---
 
-### 🔧 Core Features of Databricks Pipelines
+###  Core Features of Databricks Pipelines
 
 - **Lakeflow Declarative Pipelines**
   - *Declarative syntax*: Define pipelines in SQL or Python using a simplified, declarative approach.
