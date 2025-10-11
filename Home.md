@@ -2,7 +2,7 @@ Azure DevOps GitHub Wiki — designed to orient new readers, set expectations, a
 
 ---
 
-## Welcome to the DevOps Wiki
+## Welcome to the Azure DevOps Wiki
 
 Welcome to the **DevOps Knowledge Base** — your centralized hub for all things DevOps across our projects and environments. Whether you're onboarding, troubleshooting, or scaling infrastructure, this wiki is your go-to resource for best practices, tools, and workflows.
 
