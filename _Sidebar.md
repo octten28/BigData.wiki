@@ -9,6 +9,8 @@
 - [[Fact-and-Dimension]]
 - [[Star-vs-Snowflake]]
 - [[Common Data File Formats]]
+- [[Top Databases by Industry Sector]]
+
 
 ## CI/CD
 - [[CICD-Core-Features]]
