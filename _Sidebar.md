@@ -6,7 +6,6 @@
 ## Data Engineering
 - [[ACID]]
 - [[Big-Data]]
-- [[ADF]]
 - [[Fact-and-Dimension]]
 - [[Star-vs-Snowflake]]
 
@@ -14,6 +13,9 @@
 - [[CICD-Core-Features]]
 - [[CICD-Modular-Pipeline]]
 - [[CICD-Template-Databricks-Synapse]]
+
+## Azure Data Factory
+- [[ADF]]
 
 ## Databricks
 - [[Databricks-Core-Features]]
