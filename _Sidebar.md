@@ -12,6 +12,7 @@
 - [[Top Databases by Industry Sector]]
 - [[ETL]]
 - [[ELT]]
+- [[Azure Medallion Architecture]]
 
 ## CI/CD
 - [[CICD-Core-Features]]
