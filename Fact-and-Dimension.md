@@ -60,7 +60,4 @@ Keys | Foreign keys to dimension tables | Primary keys referenced by fact table
 Growth | Grows with each transaction | Relatively stable
 Examples | Sales, profit, quantity | Product, customer, time
 
-
-<p>Sources:   <a href="https://www.geeksforgeeks.org/computer-networks/difference-between-fact-table-and-dimension-table/">GeeksForGeeks</a>  <a href="https://www.simplilearn.com/fact-table-vs-dimension-table-article">Simplilearn</a>  <a href="https://builtin.com/articles/fact-table-vs-dimension-table">Built In</a></p>
-<p>If you're designing a data warehouse or optimizing reporting pipelines, I can help scaffold modular schemas or benchmark star vs. snowflake layouts. Want to dive into that next?</p>
 </body></html>
