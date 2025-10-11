@@ -1,4 +1,4 @@
-DevOps GitHub Wiki — designed to orient new readers, set expectations, and link out to key sections. 
+Azure DevOps GitHub Wiki — designed to orient new readers, set expectations, and link out to key sections. 
 
 ---
 
