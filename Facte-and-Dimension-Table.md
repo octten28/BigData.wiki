@@ -1,4 +1,4 @@
-<html><head></head><body><p>Absolutely! Here's a clear breakdown of the two foundational components in a data warehouse schema:</p>
+<html><head></head><body><p>Breakdown of the two foundational components in a data warehouse schema:</p>
 <hr>
 <h3>Fact Table</h3>
 <ul>
