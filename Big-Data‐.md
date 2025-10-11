@@ -4,7 +4,7 @@ Here’s a deeper breakdown of what makes big data so powerful and challenging:
 
 ---
 
-### 📊 What Is Big Data?
+###  What Is Big Data?
 
 Big data encompasses *structured*, *semi-structured*, and *unstructured* data generated at high volume, velocity, and variety—often referred to as the **3 V’s**:
 
@@ -16,7 +16,7 @@ Some models also include **Veracity** (data quality) and **Value** (usefulness) 
 
 ---
 
-### 🧠 Why Big Data Matters
+###  Why Big Data Matters
 
 Organizations use big data to:
 
@@ -27,7 +27,7 @@ Organizations use big data to:
 
 ---
 
-### 🛠️ Technologies Behind Big Data
+###  Technologies Behind Big Data
 
 To manage and analyze big data, companies rely on:
 
@@ -38,7 +38,7 @@ To manage and analyze big data, companies rely on:
 
 ---
 
-### ⚠️ Challenges
+###  Challenges
 
 Despite its benefits, big data presents hurdles:
 
