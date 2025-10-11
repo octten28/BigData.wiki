@@ -1,4 +1,4 @@
-<html><head></head><body><p><strong>Here’s a curated list of common data file formats along with their key features and advantages. Each format serves different use cases—from simple tabular data to complex hierarchical structures.</strong></p>
+<html><head></head><body><p><strong>Curated list of common data file formats along with their key features and advantages. Each format serves different use cases—from simple tabular data to complex hierarchical structures.</strong></p>
 <hr>
 <h3>📁 Common Data File Formats</h3>
 
