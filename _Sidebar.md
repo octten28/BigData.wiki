@@ -13,6 +13,7 @@
 - [[ETL]]
 - [[ELT]]
 - [[Azure Medallion Architecture]]
+- [[Widely used database types]]
 
 ## CI/CD
 - [[CICD-Core-Features]]
