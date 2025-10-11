@@ -10,7 +10,7 @@
 <li><strong>Use Case</strong>: Ideal for <em>reporting and dashboarding</em> where speed is critical and data redundancy is acceptable.</li>
 </ul>
 <hr>
-<h3>❄️ Snowflake Schema</h3>
+<h3>Snowflake Schema</h3>
 <ul>
 <li><strong>Structure</strong>: Central fact table connected to <em>normalized</em> dimension tables, which may further link to sub-dimensions—resembling a snowflake.</li>
 <li><strong>Query Performance</strong>: <em>Slower</em> due to multiple joins across normalized tables.</li>
@@ -19,7 +19,7 @@
 <li><strong>Use Case</strong>: Best for <em>data integrity and storage optimization</em>, especially in large, complex datasets.</li>
 </ul>
 <hr>
-<h3>🔍 Key Differences</h3>
+<h3> Key Differences</h3>
 
 Feature | Star Schema | Snowflake Schema
 -- | -- | --
