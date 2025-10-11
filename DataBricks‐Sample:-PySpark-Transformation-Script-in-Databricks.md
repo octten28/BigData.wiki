@@ -2,7 +2,7 @@ Here’s a sample transformation script using **PySpark in Databricks**, ideal f
 
 ---
 
-### 🧪 Sample: PySpark Transformation Script in Databricks
+###  Sample: PySpark Transformation Script in Databricks
 
 ```python
 from pyspark.sql import SparkSession
@@ -47,7 +47,7 @@ spark.sql("CREATE TABLE customers_cleaned USING DELTA LOCATION '/mnt/data/proces
 
 ---
 
-### 🔧 What This Script Does
+###  What This Script Does
 
 - Cleans and renames columns for consistency
 - Converts string dates to proper `DateType`
