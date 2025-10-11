@@ -16,6 +16,7 @@
 - [[CICD-Template-Databricks-Synapse]]
 
 ## Databricks
+- [[Databricks-Core-Features]]
 - [[Databricks-Key-Concepts]]
 - [[Databricks-Modular-Scalable]]
 - [[Databricks-Sample-PySpark]]
