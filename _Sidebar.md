@@ -38,3 +38,6 @@
 - [[Terraform-Modular-Template]]
 - [[Terraform-Synapse]]
 - [[Terraform-Template-Databricks]]
+
+## Solution Architect
+- [[SA-Template]]
