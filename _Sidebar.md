@@ -7,7 +7,7 @@
 - [[DE‐ACID]]
 - [[DE‐Big Data]]
 - [[DE-Fact and Dimension]]
-- [[DE-Star-vs-Snowflake]]
+- [[DE‐Star Vs Snowflake]]
 - [[DE-Common Data File Formats]]
 - [[DE-Top Databases by Industry Sector]]
 - [[DE-ETL]]
