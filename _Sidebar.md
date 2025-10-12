@@ -3,6 +3,9 @@
 ## Home
 - [[Home]]
 
+## Solution Architect
+- [[SA‐Azure Medallion Architecture]]
+
 ## Data Engineering
 - [[DE‐ACID]]
 - [[DE‐Big Data]]
@@ -39,5 +42,3 @@
 - [[Terraform-Synapse]]
 - [[Terraform-Template-Databricks]]
 
-## Solution Architect
-- [[SA‐Azure Medallion Architecture]]
