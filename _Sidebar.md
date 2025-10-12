@@ -4,7 +4,7 @@
 - [[Home]]
 
 ## Data Engineering
-- [[DE-ACID]]
+- [[DE‐ACID]]
 - [[Big-Data]]
 - [[Fact-and-Dimension]]
 - [[Star-vs-Snowflake]]
