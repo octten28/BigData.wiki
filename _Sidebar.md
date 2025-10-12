@@ -9,7 +9,7 @@
 - [[DE-Fact and Dimension]]
 - [[DE‐Star Vs Snowflake]]
 - [[DE‐Common Data File Formats]]
-- [[DE-Top Databases by Industry Sector]]
+- [[DE‐Top Databases by Industry Sector]]
 - [[DE-ETL]]
 - [[DE-ELT]]
 - [[DE-Azure Medallion Architecture]]
