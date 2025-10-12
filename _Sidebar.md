@@ -40,4 +40,4 @@
 - [[Terraform-Template-Databricks]]
 
 ## Solution Architect
-- [[SA-Template]]
+- [[SA‐Azure Medallion Architecture]]
