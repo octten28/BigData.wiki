@@ -6,6 +6,7 @@
 ## Solution Architect
 - [[SA‐Azure Medallion Architecture]]
 - [[SA‐Common Data File Formats]]
+- [[SA‐Top Databases by Industry Sector]]
 
 ## Data Engineering
 - [[DE‐ACID]]
