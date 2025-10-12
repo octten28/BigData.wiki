@@ -11,7 +11,7 @@
 - [[DE‐Common Data File Formats]]
 - [[DE‐Top Databases by Industry Sector]]
 - [[DE‐ELT]]
-- [[DE-ELT]]
+- [[DE‐ELT]]
 - [[DE-Azure Medallion Architecture]]
 - [[DE-Widely used database types]]
 
