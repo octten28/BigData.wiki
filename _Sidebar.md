@@ -19,7 +19,7 @@
 
 ## CI/CD
 - [[CICD‐Core Features]]
-- [[CICD-Modular-Pipeline]]
+- [[CICD‐Modular Pipeline]]
 - [[CICD-Template-Databricks-Synapse]]
 
 ## Azure Data Factory
