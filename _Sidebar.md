@@ -7,6 +7,7 @@
 - [[SA‐Azure Medallion Architecture]]
 - [[SA‐Common Data File Formats]]
 - [[SA‐Top Databases by Industry Sector]]
+- [[SA‐Widely used database types]]
 
 ## Data Engineering
 - [[DE‐ACID]]
