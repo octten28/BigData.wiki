@@ -5,7 +5,7 @@
 
 ## Data Engineering
 - [[DE‐ACID]]
-- [[Big-Data]]
+- [[DE‐Big Data]]
 - [[Fact-and-Dimension]]
 - [[Star-vs-Snowflake]]
 - [[Common Data File Formats]]
