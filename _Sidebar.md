@@ -14,6 +14,7 @@
 - [[DE‐Star Vs Snowflake]]
 - [[DE‐ETL]]
 - [[DE‐ELT]]
+- [[DE‐Fact and Dimension]]
 
 ## CI/CD
 - [[CICD-Core-Features]]
