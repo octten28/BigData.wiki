@@ -10,12 +10,12 @@
 - [[Solution Architecture Widely used database types]]
 
 ## Data Engineering
+- [[Data Engineering Pipeline]]
 - [[Data Engineering ACID]]
 - [[Data Engineering Big Data]]
 - [[Data Engineering ETL]]
 - [[Data Engineering ELT]]
 - [[Data Engineering Fact and Dimension]]
-- [[Data Engineering Pipeline]]
 - [[Data Engineering Star Vs Snowflake]]
 
 ## CI/CD
