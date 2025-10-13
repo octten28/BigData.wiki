@@ -58,5 +58,3 @@ Here’s a breakdown of key Azure Databricks optimization strategies tailored fo
 
 
 ---
-
-Would you like a modular checklist or GitHub Wiki scaffold for these practices? I can tailor one for your CI/CD pipeline, Terraform modules, or onboarding docs.
