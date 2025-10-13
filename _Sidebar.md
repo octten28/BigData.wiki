@@ -19,26 +19,26 @@
 - [[Data Engineering Star Vs Snowflake]]
 
 ## CI/CD
-- [[CICD‐Core Features]]
-- [[CICD‐Modular Pipeline]]
-- [[CICD‐Template Databricks Synapse]]
+- [[CICD Core Features]]
+- [[CICD Modular Pipeline]]
+- [[CICD Template Databricks Synapse]]
 
 ## Azure Data Factory
 - [[ADF]]
 
 ## Databricks
-- [[Databricks-Core-Features]]
-- [[Databricks-Key-Concepts]]
-- [[Databricks-Modular-Scalable]]
-- [[Databricks-Sample-PySpark]]
+- [[Databricks Core-Features]]
+- [[Databricks Key-Concepts]]
+- [[Databricks Modular-Scalable]]
+- [[Databricks Sample-PySpark]]
 
 ## Synapse
-- [[Synapse]]
+- [[Synapse Definition]]
 
 ## Terraform
-- [[Terraform-Core-Features]]
-- [[Terraform-Modular]]
-- [[Terraform-Modular-Template]]
-- [[Terraform-Synapse]]
-- [[Terraform-Template-Databricks]]
+- [[Terraform Core-Features]]
+- [[Terraform Modular]]
+- [[Terraform Modular-Template]]
+- [[Terraform Synapse]]
+- [[Terraform Template-Databricks]]
 
