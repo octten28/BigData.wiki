@@ -31,4 +31,3 @@ Here’s a breakdown of the most frequent challenges users encounter in Azure Da
 
 For deeper troubleshooting, Microsoft’s official guide on [compute issues](https://learn.microsoft.com/en-us/azure/databricks/compute/troubleshooting/) is a great starting point, and this [community thread](https://[community.databricks.com](https://community.databricks.com/t5/administration-architecture/azure-databricks-issue/td-p/49735)/t5/administration-architecture/azure-databricks-issue/td-p/49735) offers real-world insights into workspace access challenges.
 
-Would you like a modular checklist for CI/CD integration or audit logging in Databricks next?
