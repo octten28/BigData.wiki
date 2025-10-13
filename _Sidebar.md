@@ -44,3 +44,5 @@
 - [[Terraform Synapse]]
 - [[Terraform Template-Databricks]]
 
+## Data Governance
+- [[Data Governance Definition]]
