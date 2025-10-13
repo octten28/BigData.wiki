@@ -4,10 +4,10 @@
 - [[Home]]
 
 ## Solution Architect
-- [[SA‐Azure Medallion Architecture]]
-- [[SA‐Common Data File Formats]]
-- [[SA‐Top Databases by Industry Sector]]
-- [[SA‐Widely used database types]]
+- [[Solution Architecture Azure Medallion Architecture]]
+- [[Solution Architecture Common Data File Formats]]
+- [[Solution Architecture Top Databases by Industry Sector]]
+- [[Solution Architecture Widely used database types]]
 
 ## Data Engineering
 - [[Data Engineering ACID]]
