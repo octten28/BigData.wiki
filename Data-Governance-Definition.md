@@ -32,5 +32,4 @@ Azure Blueprints | Package governance policies and role assignments for repeatab
 
 <p>Sources:   <a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/cloud-scale-analytics/govern">Microsoft Learn</a>  <a href="https://www.geeksforgeeks.org/devops/understanding-azure-governance-tools/">GeeksForGeeks</a>  <a href="https://atlan.com/know/data-governance/microsoft-data-governance-tools/">Atlan</a></p>
 <hr>
-<p>Would you like a modular governance scaffold for Terraform or Azure DevOps pipelines with Purview, Key Vault, and audit logging pre-integrated? I can tailor it for resale-ready kits or recruiter visibility.</p>
 </body></html>
