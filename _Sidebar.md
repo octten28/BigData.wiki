@@ -24,7 +24,7 @@
 - [[CICD Template Databricks Synapse]]
 
 ## Azure Data Factory
-- [[ADF]]
+- [[ADF Definition]]
 
 ## Databricks
 - [[Databricks Core-Features]]
