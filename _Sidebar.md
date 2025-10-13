@@ -10,12 +10,13 @@
 - [[SA‐Widely used database types]]
 
 ## Data Engineering
-- [[DE‐ACID]]
-- [[DE‐Big Data]]
-- [[DE‐Star Vs Snowflake]]
-- [[DE‐ETL]]
-- [[DE‐ELT]]
-- [[DE‐Fact and Dimension]]
+- [[Data Engineering ACID]]
+- [[Data Engineering Big Data]]
+- [[Data Engineering ETL]]
+- [[Data Engineering ELT]]
+- [[Data Engineering Fact and Dimension]]
+- [[Data Engineering Fact and Pipeline]]
+- [[Data Engineering Star Vs Snowflake]]
 
 ## CI/CD
 - [[CICD‐Core Features]]
