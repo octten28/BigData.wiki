@@ -34,5 +34,4 @@ Docker | Containerization of services for deployment.
 
 
 <hr>
-<p>If you're benchmarking this against other orchestrators like Kubernetes, Service Fabric stands out for <strong>deep stateful service support</strong> and <strong>tight integration with Azure’s ecosystem</strong>. Want help scaffolding a modular Service Fabric deployment with CI/CD and audit logging? I can help you build that next.</p>
 </body></html>
