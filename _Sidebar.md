@@ -31,6 +31,7 @@
 - [[Databricks Key-Concepts]]
 - [[Databricks Modular-Scalable]]
 - [[Databricks Sample-PySpark]]
+- [[Databricks Optimization]]
 
 ## Synapse
 - [[Synapse Definition]]
