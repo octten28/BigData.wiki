@@ -34,13 +34,6 @@
 - [[Databricks Sample-PySpark]]
 - [[Databricks Optimization]]
 
-## Terraform
-- [[Terraform Core-Features]]
-- [[Terraform Modular]]
-- [[Terraform Modular-Template]]
-- [[Terraform Synapse]]
-- [[Terraform Template-Databricks]]
-
 ## Synapse
 - [[Synapse Definition]]
 
@@ -49,3 +42,11 @@
 - [[Solution Architecture Common Data File Formats]]
 - [[Solution Architecture Top Databases by Industry Sector]]
 - [[Solution Architecture Widely used database types]]
+
+## Terraform
+- [[Terraform Core-Features]]
+- [[Terraform Modular]]
+- [[Terraform Modular-Template]]
+- [[Terraform Synapse]]
+- [[Terraform Template-Databricks]]
+
