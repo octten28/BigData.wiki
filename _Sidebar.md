@@ -3,11 +3,17 @@
 ## Home
 - [[Home]]
 
-## Solution Architecture
-- [[Solution Architecture Azure Medallion Architecture]]
-- [[Solution Architecture Common Data File Formats]]
-- [[Solution Architecture Top Databases by Industry Sector]]
-- [[Solution Architecture Widely used database types]]
+## Azure Data Factory
+- [[ADF Definition]]
+- [[ADF Optimization]]
+
+## Azure Fabric
+- [[Azure Fabric Defintion]]
+
+## CI/CD
+- [[CICD Core Features]]
+- [[CICD Modular Pipeline]]
+- [[CICD Template Databricks Synapse]]
 
 ## Data Engineering
 - [[Data Engineering Pipeline]]
@@ -18,14 +24,8 @@
 - [[Data Engineering Fact and Dimension]]
 - [[Data Engineering Star Vs Snowflake]]
 
-## CI/CD
-- [[CICD Core Features]]
-- [[CICD Modular Pipeline]]
-- [[CICD Template Databricks Synapse]]
-
-## Azure Data Factory
-- [[ADF Definition]]
-- [[ADF Optimization]]
+## Data Governance
+- [[Data Governance Definition]]
 
 ## Databricks
 - [[Databricks Core-Features]]
@@ -34,9 +34,6 @@
 - [[Databricks Sample-PySpark]]
 - [[Databricks Optimization]]
 
-## Synapse
-- [[Synapse Definition]]
-
 ## Terraform
 - [[Terraform Core-Features]]
 - [[Terraform Modular]]
@@ -44,8 +41,11 @@
 - [[Terraform Synapse]]
 - [[Terraform Template-Databricks]]
 
-## Data Governance
-- [[Data Governance Definition]]
+## Synapse
+- [[Synapse Definition]]
 
-## Azure Fabric
-- [[Azure Fabric Defintion]]
+## Solution Architecture
+- [[Solution Architecture Azure Medallion Architecture]]
+- [[Solution Architecture Common Data File Formats]]
+- [[Solution Architecture Top Databases by Industry Sector]]
+- [[Solution Architecture Widely used database types]]
