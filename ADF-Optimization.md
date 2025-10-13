@@ -48,5 +48,3 @@ To optimize Azure Data Factory (ADF), focus on efficient data flow design, resou
 • Pythian’s ADF strategy blog 9F742443-6C92-4C44-BF58-8F5A7C53B6F1
 • i3 Solutions implementation tips 9F742443-6C92-4C44-BF58-8F5A7C53B6F1
 
-
-Would you like a modular checklist or a recruiter-optimized summary for your documentation kit? I can scaffold one tailored to your CI/CD and audit logging goals.
