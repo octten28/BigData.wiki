@@ -47,5 +47,5 @@
 ## Data Governance
 - [[Data Governance Definition]]
 
-## Azure Fabric Defintion
+## Azure Fabric
 - [[Azure Fabric Defintion]]
