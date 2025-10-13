@@ -57,5 +57,3 @@ Data Orchestration	Coordination of pipeline tasks using tools like Apache Airflo
 Sources:  9F742443-6C92-4C44-BF58-8F5A7C53B6F1
 
 ---
-
-If you’d like, I can scaffold a modular pipeline tailored to your Azure DevOps and Terraform stack, or benchmark pipeline types for global deployment. Just say the word!
