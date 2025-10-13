@@ -34,6 +34,7 @@
 - [[Databricks Sample-PySpark]]
 - [[Databricks Optimization]]
 - [[Databricks Pipeline Optimization]]
+- [[Databricks Common Issue]]
 
 ## Synapse
 - [[Synapse Definition]]
