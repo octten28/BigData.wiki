@@ -26,6 +26,8 @@
 ## Azure Data Factory
 - [[ADF Definition]]
 - [[ADF Optimization]]
+### Azure Data Factory
+- [[Temp]]
 
 ## Databricks
 - [[Databricks Core-Features]]
