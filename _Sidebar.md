@@ -3,7 +3,7 @@
 ## Home
 - [[Home]]
 
-## Solution Architect
+## Solution Architecture
 - [[Solution Architecture Azure Medallion Architecture]]
 - [[Solution Architecture Common Data File Formats]]
 - [[Solution Architecture Top Databases by Industry Sector]]
