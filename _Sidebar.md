@@ -46,7 +46,7 @@
 - [[Solution Architecture Top Databases by Industry Sector]]
 - [[Solution Architecture Widely used database types]]
 
-##SQL
+## SQL
 - [[SQL Optimization]]
 
 ## Synapse
