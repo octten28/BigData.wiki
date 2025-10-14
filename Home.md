@@ -19,7 +19,7 @@ This wiki serves as a centralized knowledge base for planning, deploying, and ma
 - **Azure Key Vault**: Secure secrets and credential management  
 - **Azure Monitor & Log Analytics**: Observability and audit logging  
 
-### 📁 Wiki Structure
+###  Wiki Structure
 - **01_Overview**: High-level architecture, use cases, and business value  
 - **02_Infra_Templates**: Terraform modules, Bicep scripts, and deployment guides  
 - **03_Pipelines**: CI/CD workflows, Data Factory pipelines, and Synapse integration  
