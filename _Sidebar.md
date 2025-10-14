@@ -1,4 +1,4 @@
-# Azure DevOps Wiki Navigation
+# Azure BugData Wiki Navigation
 
 ## Home
 - [[Home]]
