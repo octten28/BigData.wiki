@@ -1,4 +1,4 @@
-# Azure BugData Wiki Navigation
+# Azure BigData Wiki Navigation
 
 ## Home
 - [[Home]]
