@@ -33,7 +33,7 @@ This wiki serves as a centralized knowledge base for planning, deploying, and ma
 - Secure your environment with [[04_Security](https://copilot.microsoft.com/chats/04_Security.md)](./04_Security.md)  
 - Contribute and extend documentation via [[05_Documentation](https://copilot.microsoft.com/chats/05_Documentation.md)](./05_Documentation.md)  
 
-### 🌐 Global Mobility & Scalability
+###  Global Mobility & Scalability
 This wiki is optimized for globally distributed teams and hybrid workflows. All modules are designed to be region-agnostic, audit-compliant, and recruiter-visible.
 
 ---
