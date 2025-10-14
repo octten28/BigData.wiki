@@ -52,5 +52,3 @@ AWS DMS	Cloud-native	CDC for migration and replication across AWS services
 • Store CDC logs in Delta Lake or Synapse for auditability and rollback.
 • Document CDC flows in GitHub Wiki with diagrams and lineage metadata.
 
-
-Would you like a recruiter-optimized CDC implementation guide or a modular Terraform scaffold for CDC pipelines? I can generate one for you.
