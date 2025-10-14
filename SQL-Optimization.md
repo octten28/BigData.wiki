@@ -66,5 +66,3 @@ WHERE email = 'a@b.com'
   7. Consider architectural fixes: partitioning, caching, or denormalization.
 
 ---
-
-If you give me one slow query and its execution plan, I will analyze it and propose 2–3 concrete changes with estimated impact and example DDL/DML.
