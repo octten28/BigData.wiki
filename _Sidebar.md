@@ -40,6 +40,9 @@
 - [[Databricks Pipeline Optimization]]
 - [[Databricks Common Issue]]
 
+## DevOps
+- [[]]
+
 ## Solution Architecture
 - [[Solution Architecture Azure Medallion Architecture]]
 - [[Solution Architecture Common Data File Formats]]
