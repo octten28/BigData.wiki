@@ -41,7 +41,7 @@
 - [[Databricks Common Issue]]
 
 ## DevOps
-- [[]]
+- [[Azure DevOps]]
 
 ## Solution Architecture
 - [[Solution Architecture Azure Medallion Architecture]]
