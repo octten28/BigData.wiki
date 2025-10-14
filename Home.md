@@ -1,50 +1,56 @@
-Azure DevOps GitHub Wiki — designed to orient new readers, set expectations, and link out to key sections. 
+Here’s the full intro content for your Azure BigData Wiki, formatted for direct use or editing:
 
 ---
 
-## Welcome to the Azure DevOps Wiki
+Welcome to the Azure BigData Wiki
 
-Welcome to the **DevOps Knowledge Base** — your centralized hub for all things DevOps across our projects and environments. Whether you're onboarding, troubleshooting, or scaling infrastructure, this wiki is your go-to resource for best practices, tools, and workflows.
+This wiki serves as a centralized knowledge base for planning, deploying, and managing enterprise-grade Big Data solutions on Microsoft Azure. It is designed to support technical teams, project managers, and stakeholders involved in data engineering, analytics, and cloud-native infrastructure.
+
+🎯 Purpose
+
+• Provide modular, scalable documentation for Azure Big Data components
+• Enable frictionless onboarding and cross-functional collaboration
+• Serve as a recruiter-optimized showcase of technical capabilities and architecture
+
+
+🧱 Core Technologies
+
+• Azure Synapse Analytics: Unified analytics platform for big data and data warehousing
+• Azure Data Lake Storage Gen2: Scalable storage for structured and unstructured data
+• Azure Databricks: Collaborative Apache Spark-based analytics
+• Azure Data Factory: Orchestration and ETL pipelines
+• Azure Key Vault: Secure secrets and credential management
+• Azure Monitor & Log Analytics: Observability and audit logging
+
+
+📁 Wiki Structure
+
+• 01_Overview: High-level architecture, use cases, and business value
+• 02_Infra_Templates: Terraform modules, Bicep scripts, and deployment guides
+• 03_Pipelines: CI/CD workflows, Data Factory pipelines, and Synapse integration
+• 04_Security: Key Vault integration, RBAC, and audit logging strategies
+• 05_Documentation: Markdown templates, GitHub Wiki scaffolds, and onboarding kits
+
+
+🚀 Getting Started
+
+• Review the 01_Overview for solution context
+• Clone the repo and explore 02_Infra_Templates
+• Use 03_Pipelines to scaffold your data workflows
+• Secure your environment with 04_Security
+• Contribute and extend documentation via 05_Documentation
+
+
+🌐 Global Mobility & Scalability
+
+This wiki is optimized for globally distributed teams and hybrid workflows. All modules are designed to be region-agnostic, audit-compliant, and recruiter-visible.
+
+---
+
+For questions, contributions, or roadmap planning, please contact the project maintainer or submit a pull request.
+
+Happy benchmarking and building!
 
 ---
 
-### What You'll Find Here
-
-- **Setup Guides**  
-  Step-by-step instructions for local and cloud-based environments, including Azure, GitHub Actions, and containerized pipelines.
-
-- ** Modules & Pipelines**  
-  Modular breakdowns of CI/CD workflows, reusable templates, and pipeline-as-code strategies.
-
-- ** Security & Governance**  
-  Patterns for secrets management, audit logging, compliance, and secure DevOps practices.
-
-- ** Monitoring & Observability**  
-  Dashboards, alerts, and telemetry integration using tools like Azure Monitor, Prometheus, and Grafana.
-
-- ** Documentation Architecture**  
-  Guidelines for writing, organizing, and scaling documentation using Markdown, GitHub Wiki, and modular knowledge bases.
-
----
-
-###  Getting Started
-
-New here? Start with these essentials:
-
-- [[Getting Started Guide](https://copilot.microsoft.com/chats/Getting-Started)](Getting-Started)
-- [[Dev Environment Setup](https://copilot.microsoft.com/chats/Setup-Guide)](Setup-Guide)
-- [[CI/CD Pipeline Overview](https://copilot.microsoft.com/chats/Pipelines-Overview)](Pipelines-Overview)
-- [[Common Troubleshooting](https://copilot.microsoft.com/chats/Troubleshooting)](Troubleshooting)
-
----
-
-###  Philosophy
-
-We believe in:
-
-- **Modularity**: Reusable, composable components across environments.
-- **Automation First**: Reduce toil, increase reliability.
-- **Traceability**: Every change is logged, auditable, and reviewable.
-- **Documentation as Code**: Docs evolve with the system — not after it.
-
----
+Would you like me to scaffold the next section—like the Overview or Infra Templates—or help you modularize this into GitHub Wiki folders and Markdown files?
