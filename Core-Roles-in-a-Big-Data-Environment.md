@@ -35,5 +35,4 @@ Cloud Infrastructure Engineer | Manage cloud-native environments (e.g., Azure, G
 <li><strong>Enable audit logging and Key Vault integration</strong> for compliance and security</li>
 </ul>
 <hr>
-<p>Would you like a recruiter-optimized role matrix or modular onboarding doc template tailored to your Azure DevOps and Terraform stack? I can scaffold one for global mobility and team enablement.</p>
 </body></html>
