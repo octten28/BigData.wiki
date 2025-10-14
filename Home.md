@@ -1,4 +1,3 @@
-Here’s the full intro content for your Azure BigData Wiki, formatted for direct use or editing:
 
 ---
 
@@ -52,5 +51,3 @@ For questions, contributions, or roadmap planning, please contact the project ma
 Happy benchmarking and building!
 
 ---
-
-Would you like me to scaffold the next section—like the Overview or Infra Templates—or help you modularize this into GitHub Wiki folders and Markdown files?
