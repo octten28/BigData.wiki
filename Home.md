@@ -1,5 +1,3 @@
-Here’s the full intro content for your Azure BigData Wiki, formatted for direct use or editing:
-
 ---
 
 ## Welcome to the Azure BigData Wiki
