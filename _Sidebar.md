@@ -11,7 +11,7 @@
 - [[Azure Fabric Defintion]]
 
 ## CDC
-- [[CDC]]
+- [[CDC Definition]]
 
 ## CI/CD
 - [[CICD Core Features]]
