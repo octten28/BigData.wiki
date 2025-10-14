@@ -40,14 +40,14 @@
 - [[Databricks Pipeline Optimization]]
 - [[Databricks Common Issue]]
 
-## Synapse
-- [[Synapse Definition]]
-
 ## Solution Architecture
 - [[Solution Architecture Azure Medallion Architecture]]
 - [[Solution Architecture Common Data File Formats]]
 - [[Solution Architecture Top Databases by Industry Sector]]
 - [[Solution Architecture Widely used database types]]
+
+## Synapse
+- [[Synapse Definition]]
 
 ## Terraform
 - [[Terraform Core-Features]]
