@@ -78,5 +78,3 @@ module "key_vault" {
   └── terraform-modules.md
 
 
-
-Let me know if you want this split into individual `.md` files or scaffolded into a repo structure. I can also add CI/CD badges, README templates, or onboarding checklists.
