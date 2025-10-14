@@ -12,7 +12,7 @@
 
 ## CDC
 - [[CDC Definition]]
-- [[]]
+- [[CDC Template]]
 
 ## CI/CD
 - [[CICD Core Features]]
