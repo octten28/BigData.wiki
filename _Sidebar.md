@@ -10,6 +10,9 @@
 ## Azure Fabric
 - [[Azure Fabric Defintion]]
 
+## CDC
+- [[CDC]]
+
 ## CI/CD
 - [[CICD Core Features]]
 - [[CICD Modular Pipeline]]
