@@ -1,6 +1,6 @@
 <html><head></head><body><p><strong>ELT stands for Extract, Load, Transform—a modern data integration approach optimized for cloud-native platforms.</strong> Unlike ETL, ELT loads raw data into the target system first, then transforms it using the system’s compute power.</p>
 <hr>
-<h3>🔄 ELT Process Breakdown</h3>
+<h3> ELT Process Breakdown</h3>
 <ul>
 <li><strong>Extract</strong>: Pulls data from various sources—databases, APIs, flat files, etc.—just like ETL.</li>
 <li><strong>Load</strong>: Instead of transforming data first, ELT loads raw data directly into a <strong>data warehouse</strong> or <strong>data lake</strong> (e.g., Snowflake, BigQuery, Azure Synapse).</li>
@@ -26,5 +26,4 @@ Use Cases | Legacy systems, compliance-heavy | Big data, real-time analytics
 <li><strong>Cost efficiency</strong>: Pay-as-you-go compute models optimize resource usage.</li>
 </ul>
 <hr>
-<p>If you're benchmarking ELT pipelines for Azure Synapse, Databricks, or Snowflake, I can scaffold modular workflows with audit logging, Key Vault integration, and recruiter-optimized documentation. Just say the word.</p>
 </body></html>
