@@ -15,7 +15,7 @@ A Data Engineering Pipeline is a set of tools and processes that automate the fl
 
 ---
 
-🔄 Key Components
+ Key Components
 
 1. Source: Where the data originates (e.g., CRM systems, logs, IoT devices)
 2. Processing Steps:• Extraction: Pulling raw data
