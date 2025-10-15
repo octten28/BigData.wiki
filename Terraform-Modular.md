@@ -1,6 +1,6 @@
 <html><head></head><body><p>Modular summary of <strong>Azure Terraform's features and advantages</strong>, tailored for your enterprise-grade workflows and global mobility goals:</p>
 <hr>
-<h3>🔧 <strong>Core Features of Azure Terraform</strong></h3>
+<h3> <strong>Core Features of Azure Terraform</strong></h3>
 
 Feature | Description
 -- | --
