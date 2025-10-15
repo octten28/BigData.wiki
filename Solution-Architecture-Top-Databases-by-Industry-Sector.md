@@ -1,6 +1,6 @@
 <html><head></head><body><p><strong>Here’s a breakdown of the top databases used across major industries in 2025: Oracle, MySQL, SQL Server, PostgreSQL, and MongoDB dominate enterprise and cloud-native deployments.</strong></p>
 <hr>
-<h3>🏢 Top Databases by Industry Sector</h3>
+<h3> Top Databases by Industry Sector</h3>
 
 Industry | Commonly Used Databases
 -- | --
@@ -18,7 +18,7 @@ Media & Entertainment | MongoDB, Cassandra, PostgreSQL, Redis – for content de
 
 <p>Sources:   <a href="https://db-engines.com/en/ranking">DB-Engines</a>  <a href="https://www.zucisystems.com/blog/most-popular-databases/">Zuci Systems</a>  <a href="https://www.kingswaysoft.com/resources/industry-analysis/top-database-management-systems">KingswaySoft</a></p>
 <hr>
-<h3>🔝 Overall Most Popular Databases in 2025</h3>
+<h3> Overall Most Popular Databases in 2025</h3>
 <p>According to DB-Engines and industry analysis:</p>
 <ul>
 <li><strong>Oracle</strong> – Still dominant in finance, healthcare, and government due to its robust security and compliance features  <a href="https://db-engines.com/en/ranking">DB-Engines</a>.</li>
