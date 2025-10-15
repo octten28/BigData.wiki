@@ -2,7 +2,7 @@ To optimize Azure Data Factory (ADF), focus on efficient data flow design, resou
 
 ---
 
-🔧 Core Optimization Strategies for Azure Data Factory
+ Core Optimization Strategies for Azure Data Factory
 
 1. Mapping Data Flow Performance Tuning
 
