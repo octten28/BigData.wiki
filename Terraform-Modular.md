@@ -16,7 +16,7 @@ Secrets Management | Secure integration with Azure Key Vault for sensitive data
 <hr>
 <h3> <strong>Advantages for Enterprise and Global Teams</strong></h3>
 <ul>
-<li><p><strong>🔁 Repeatability &amp; Consistency:</strong></p>
+<li><p><strong> Repeatability &amp; Consistency:</strong></p>
 <ul>
 <li>Ensures identical infrastructure across dev, test, and prod environments</li>
 </ul></li>
@@ -28,7 +28,7 @@ Secrets Management | Secure integration with Azure Key Vault for sensitive data
 <ul>
 <li>Supports RBAC, audit logging, and policy-as-code enforcement</li>
 </ul></li>
-<li><p><strong>💸 Cost Optimization:</strong></p>
+<li><p><strong> Cost Optimization:</strong></p>
 <ul>
 <li>Automate resource cleanup and enforce tagging for budget tracking</li>
 </ul></li>
