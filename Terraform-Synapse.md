@@ -10,7 +10,7 @@ Full **modular Terraform pipeline** for Azure, covering:
 
 ##  `modules/synapse/` — Synapse Analytics with Audit & SP Triggers
 
-### 📁 Structure
+###  Structure
 
 ```
 modules/synapse/
