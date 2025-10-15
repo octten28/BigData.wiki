@@ -4,7 +4,7 @@ Here’s a GitHub Wiki–ready version of your Azure Full Ingestion Pipeline Tem
 
 #  Azure Full Ingestion Pipeline Template
 
-## 1. 🔧 Source Configuration
+## 1.  Source Configuration
 - **Supported sources**: SQL Server, PostgreSQL, MySQL, Cosmos DB, Blob Storage, REST APIs  
 - **CDC (Change Data Capture)**: Enable log-based CDC (e.g., via Debezium or native SQL CDC)  
 - **Authentication**: Use Azure Key Vault for secrets and connection strings  
