@@ -4,13 +4,13 @@ Here’s a breakdown tailored for your modular infrastructure mindset and global
 
 ---
 
-🧠 What Is CDC?
+ What Is CDC?
 
 Change Data Capture (CDC) is a technique that identifies and transfers only the changes (inserts, updates, deletes) from a source database to a target system—such as a data warehouse, lakehouse, or streaming platform. Instead of full reloads, CDC sends deltas, enabling near real-time sync across systems 9F742443-6C92-4C44-BF58-8F5A7C53B6F1.
 
 ---
 
-🚀 Benefits of CDC in Data Engineering
+ Benefits of CDC in Data Engineering
 
 • Real-time replication: Keeps data pipelines fresh for analytics, dashboards, and ML models 9F742443-6C92-4C44-BF58-8F5A7C53B6F1.
 • Reduced load: Avoids full table scans, minimizing compute and storage costs.
@@ -21,7 +21,7 @@ Change Data Capture (CDC) is a technique that identifies and transfers only the 
 
 ---
 
-🛠️ CDC Implementation Patterns
+ CDC Implementation Patterns
 
 Pattern	Description	Use Case	
 Log-based CDC	Reads database transaction logs (e.g., WAL, binlog)	High-performance, minimal impact	
@@ -32,7 +32,7 @@ Diff-based CDC	Compares snapshots to detect changes	Useful for batch systems, no
 
 ---
 
-🧰 Popular CDC Tools
+ Popular CDC Tools
 
 Tool	Type	Strengths	
 Debezium	Open-source	Kafka-native, log-based CDC for MySQL, PostgreSQL, SQL Server	
@@ -45,7 +45,7 @@ AWS DMS	Cloud-native	CDC for migration and replication across AWS services
 
 ---
 
-🧩 Integration Tips for Modular Pipelines
+ Integration Tips for Modular Pipelines
 
 • Use Debezium + Kafka + Spark Structured Streaming for scalable, event-driven CDC.
 • Apply Terraform modules to provision CDC connectors and Kafka topics.
