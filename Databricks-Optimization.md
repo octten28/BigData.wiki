@@ -4,7 +4,7 @@ Here’s a breakdown of key Azure Databricks optimization strategies tailored fo
 
 ---
 
-⚙️ 1. Cluster Configuration Best Practices
+ 1. Cluster Configuration Best Practices
 
 • Use autoscaling clusters to dynamically adjust resources based on workload demand.
 • Choose the right VM types: For compute-intensive tasks, use memory-optimized (e.g., `E-series`) or compute-optimized (e.g., `F-series`) VMs.
@@ -14,7 +14,7 @@ Here’s a breakdown of key Azure Databricks optimization strategies tailored fo
 
 ---
 
-📦 2. Delta Lake Optimization
+ 2. Delta Lake Optimization
 
 • Partition data by frequently queried columns (e.g., `date`, `region`) to reduce scan time.
 • Use `OPTIMIZE` and `ZORDER` to compact small files and improve query performance on specific columns 9F742443-6C92-4C44-BF58-8F5A7C53B6F1.
@@ -32,7 +32,7 @@ Here’s a breakdown of key Azure Databricks optimization strategies tailored fo
 
 ---
 
-🔐 4. Security, Governance & Audit Logging
+ 4. Security, Governance & Audit Logging
 
 • Enable Unity Catalog for fine-grained access control and centralized governance 9F742443-6C92-4C44-BF58-8F5A7C53B6F1.
 • Log cluster events and notebook activity to Azure Monitor or Log Analytics for audit trails.
@@ -41,7 +41,7 @@ Here’s a breakdown of key Azure Databricks optimization strategies tailored fo
 
 ---
 
-💰 5. Cost Optimization
+ 5. Cost Optimization
 
 • Monitor usage with cost analysis dashboards in Azure and Databricks.
 • Use spot instances for non-critical workloads to reduce compute costs.
@@ -50,7 +50,7 @@ Here’s a breakdown of key Azure Databricks optimization strategies tailored fo
 
 ---
 
-📚 Resources
+ Resources
 
 • Microsoft Learn: Azure Databricks Best Practices 9F742443-6C92-4C44-BF58-8F5A7C53B6F1
 • Databricks Optimization Guide eBook 9F742443-6C92-4C44-BF58-8F5A7C53B6F1
