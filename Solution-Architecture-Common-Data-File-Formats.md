@@ -1,6 +1,6 @@
 <html><head></head><body><p><strong>Curated list of common data file formats along with their key features and advantages. Each format serves different use cases—from simple tabular data to complex hierarchical structures.</strong></p>
 <hr>
-<h3>📁 Common Data File Formats</h3>
+<h3> Common Data File Formats</h3>
 
 Format | Features | Advantages
 -- | -- | --
@@ -17,7 +17,7 @@ YAML (YAML Ain’t Markup Language) | Human-readable, indentation-based | ✅ Ea
 
 
 <hr>
-<h3>🧠 Format Selection Tips</h3>
+<h3> Format Selection Tips</h3>
 <ul>
 <li>Use <strong>CSV/TSV</strong> for simple tabular data and interoperability.</li>
 <li>Use <strong>JSON/XML/YAML</strong> for structured or hierarchical data.</li>
@@ -25,5 +25,4 @@ YAML (YAML Ain’t Markup Language) | Human-readable, indentation-based | ✅ Ea
 <li>Use <strong>XLSX/PDF</strong> for business documents and presentation-ready outputs.</li>
 </ul>
 <p>Sources:   <a href="https://www.quadratichq.com/blog/common-data-file-formats-explained">quadratichq.com</a>  <a href="https://mindmapai.app/mind-mapping/common-data-file-formats">mindmapai.app</a>  <a href="https://www.hotbot.com/articles/data-formats-json-xml-csv/">HotBot</a></p>
-<p>Would you like a modular decision tree or cheat sheet for choosing formats based on use case (e.g., cloud pipelines, API payloads, audit logs)?</p>
 </body></html>
