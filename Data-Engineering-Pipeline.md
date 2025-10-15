@@ -4,7 +4,7 @@ Here’s a detailed breakdown of what it entails:
 
 ---
 
-🛠️ Core Definition
+ Core Definition
 
 A Data Engineering Pipeline is a set of tools and processes that automate the flow of data from its origin (e.g., databases, APIs, sensors) to a destination (e.g., data warehouse, data lake, analytics dashboard). It ensures that data is:
 
@@ -27,7 +27,7 @@ A Data Engineering Pipeline is a set of tools and processes that automate the fl
 
 ---
 
-🧱 Architecture Types
+ Architecture Types
 
 • Batch Pipelines: Process data in chunks at scheduled intervals
 • Streaming Pipelines: Handle real-time data flow (e.g., Kafka, Spark Streaming)
@@ -36,7 +36,7 @@ A Data Engineering Pipeline is a set of tools and processes that automate the fl
 
 ---
 
-🚀 Why It Matters
+ Why It Matters
 
 • Enables scalable analytics and machine learning
 • Supports data governance and compliance
@@ -46,7 +46,7 @@ A Data Engineering Pipeline is a set of tools and processes that automate the fl
 
 ---
 
-🧩 Related Concepts
+ Related Concepts
 
 Term	Description	
 ETL Pipeline	Extract, Transform, Load — a subset of data pipelines focused on structured data movement	
