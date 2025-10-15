@@ -42,7 +42,7 @@ To optimize Azure Data Factory (ADF), focus on efficient data flow design, resou
 
 ---
 
-📘 Additional Resources
+ Additional Resources
 
 • Microsoft’s official performance tuning guide 9F742443-6C92-4C44-BF58-8F5A7C53B6F1
 • Pythian’s ADF strategy blog 9F742443-6C92-4C44-BF58-8F5A7C53B6F1
