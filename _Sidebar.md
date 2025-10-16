@@ -7,9 +7,6 @@
 - [[ADF Definition]]
 - [[ADF Optimization]]
 
-## Azure Fabric
-- [[Azure Fabric Defintion]]
-
 ## CDC
 - [[CDC Definition]]
 - [[CDC Template]]
@@ -42,6 +39,9 @@
 
 ## DevOps
 - [[DevOps]]
+
+## Fabric
+- [[Azure Fabric Defintion]]
 
 ## Solution Architecture
 - [[Solution Architecture Azure Medallion Architecture]]
