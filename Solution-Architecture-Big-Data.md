@@ -1,4 +1,4 @@
-<html><head></head><body><p>Absolutely, A. Here's a rewritten version that includes Medallion alongside other big data architectures, tailored for your benchmarking and documentation workflow:</p>
+<html><head></head><body><p>Medallion alongside other big data architectures, tailored for your benchmarking and documentation workflow:</p>
 <hr>
 <h2>Big Data Architectures: Medallion and Beyond</h2>
 <p>Modern data platforms offer a variety of architectural patterns to support scalable, governed, and modular analytics. Here's a comparative overview of key architectures, including Medallion, to help you benchmark for Microsoft Fabric, hybrid ingestion pipelines, and resale-ready documentation.</p>
