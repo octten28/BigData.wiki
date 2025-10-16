@@ -22,11 +22,13 @@
 - [[Data Engineering Big Data]]
 - [[Data Engineering ETL]]
 - [[Data Engineering ELT]]
-- [[Data Engineering Fact and Dimension]]
-- [[Data Engineering Star Vs Snowflake]]
 
 ## Data Governance
 - [[Data Governance Definition]]
+
+## Data Modeling
+- [[Data Engineering Fact and Dimension]]
+- [[Data Engineering Star Vs Snowflake]]
 
 ## Databricks
 - [[Databricks Core-Features]]
