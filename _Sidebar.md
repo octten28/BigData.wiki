@@ -27,7 +27,7 @@
 - [[Data Governance Definition]]
 
 ## Data Modeling
-- [[Data Engineering Fact and Dimension]]
+- [[Dimension Modeling Fact and Dimension]]
 - [[Data Engineering Star Vs Snowflake]]
 
 ## Data WareHouse
