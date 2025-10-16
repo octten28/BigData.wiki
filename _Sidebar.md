@@ -57,6 +57,7 @@
 - [[Solution Architecture Common Data File Formats]]
 - [[Solution Architecture Top Databases by Industry Sector]]
 - [[Solution Architecture Widely used database types]]
+- [[Solution Architecture Big Data Architecture]]
 
 ## SQL
 - [[SQL Optimization]]
