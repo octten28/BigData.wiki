@@ -6,6 +6,7 @@
 ## Azure Data Factory
 - [[ADF Definition]]
 - [[ADF Optimization]]
+- [[ADF sample pipeline template]]
 
 ## CDC
 - [[CDC Definition]]
