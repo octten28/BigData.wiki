@@ -27,6 +27,7 @@
 - [[Data Governance Definition]]
 
 ## Data Modeling
+- [[Data Modeling Types]]
 - [[Dimension Modeling Fact and Dimension]]
 - [[Dimension Modeling Star Vs Snowflake]]
 
