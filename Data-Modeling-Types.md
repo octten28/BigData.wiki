@@ -1,6 +1,6 @@
 <html><head></head><body><p>Here’s a comprehensive list of <strong>data modeling types</strong>, spanning conceptual, logical, physical, and specialized approaches—including dimensional models like star and snowflake schemas:</p>
 <hr>
-<h2>🧠 1. <strong>Conceptual Data Modeling</strong></h2>
+<h2> 1. <strong>Conceptual Data Modeling</strong></h2>
 <ul>
 <li><strong>Purpose</strong>: High-level overview of business entities and relationships.</li>
 <li><strong>Features</strong>:
@@ -12,7 +12,7 @@
 <li><strong>Industries</strong>: ERP, CRM, healthcare planning.</li>
 </ul>
 <hr>
-<h2>🧩 2. <strong>Logical Data Modeling</strong></h2>
+<h2> 2. <strong>Logical Data Modeling</strong></h2>
 <ul>
 <li><strong>Purpose</strong>: Detailed structure of data elements and relationships.</li>
 <li><strong>Features</strong>:
@@ -24,7 +24,7 @@
 <li><strong>Industries</strong>: Banking, insurance, compliance-heavy sectors.</li>
 </ul>
 <hr>
-<h2>🛠️ 3. <strong>Physical Data Modeling</strong></h2>
+<h2> 3. <strong>Physical Data Modeling</strong></h2>
 <ul>
 <li><strong>Purpose</strong>: Blueprint for actual database implementation.</li>
 <li><strong>Features</strong>:
@@ -36,7 +36,7 @@
 <li><strong>Industries</strong>: High-volume transactional systems, cloud-native platforms.</li>
 </ul>
 <hr>
-<h2>📊 4. <strong>Dimensional Data Modeling</strong></h2>
+<h2> 4. <strong>Dimensional Data Modeling</strong></h2>
 <p>Optimized for analytics and reporting. Includes:</p>
 
 Model Type | Features | Advantages | Industries
@@ -54,7 +54,7 @@ Bridge Table | Resolves many-to-many relationships | Preserves complex links | E
 
 
 <hr>
-<h2>🧬 5. <strong>Data Vault Modeling</strong></h2>
+<h2> 5. <strong>Data Vault Modeling</strong></h2>
 <ul>
 <li><strong>Components</strong>: Hubs (keys), Links (relationships), Satellites (context).</li>
 <li><strong>Advantages</strong>:
@@ -64,7 +64,7 @@ Bridge Table | Resolves many-to-many relationships | Preserves complex links | E
 <li><strong>Industries</strong>: Government, banking, large-scale data lakes.</li>
 </ul>
 <hr>
-<h2>🧮 6. <strong>NoSQL Data Modeling</strong></h2>
+<h2> 6. <strong>NoSQL Data Modeling</strong></h2>
 <ul>
 <li><strong>Types</strong>:
 <ul>
@@ -80,7 +80,7 @@ Bridge Table | Resolves many-to-many relationships | Preserves complex links | E
 <li><strong>Industries</strong>: Social media, IoT, real-time apps.</li>
 </ul>
 <hr>
-<h2>🌳 7. <strong>Hierarchical Data Modeling</strong></h2>
+<h2> 7. <strong>Hierarchical Data Modeling</strong></h2>
 <ul>
 <li><strong>Structure</strong>: Tree-like parent-child relationships.</li>
 <li><strong>Advantages</strong>:
@@ -90,7 +90,7 @@ Bridge Table | Resolves many-to-many relationships | Preserves complex links | E
 <li><strong>Industries</strong>: Telecom switches, legacy ERP.</li>
 </ul>
 <hr>
-<h2>🔗 8. <strong>Network Data Modeling</strong></h2>
+<h2> 8. <strong>Network Data Modeling</strong></h2>
 <ul>
 <li><strong>Structure</strong>: Graph-like with many-to-many relationships.</li>
 <li><strong>Advantages</strong>:
@@ -100,7 +100,7 @@ Bridge Table | Resolves many-to-many relationships | Preserves complex links | E
 <li><strong>Industries</strong>: Legacy systems, manufacturing.</li>
 </ul>
 <hr>
-<h2>🧠 9. <strong>Object-Oriented Data Modeling</strong></h2>
+<h2> 9. <strong>Object-Oriented Data Modeling</strong></h2>
 <ul>
 <li><strong>Structure</strong>: Combines data and behavior (methods).</li>
 <li><strong>Advantages</strong>:
