@@ -110,5 +110,4 @@ Bridge Table | Resolves many-to-many relationships | Preserves complex links | E
 <li><strong>Industries</strong>: Software engineering, simulation systems.</li>
 </ul>
 <hr>
-<p>Would you like this scaffolded into a modular wiki for Microsoft Fabric or hybrid ingestion pipelines? I can align it with Medallion architecture or recruiter-ready documentation.</p>
 </body></html>
