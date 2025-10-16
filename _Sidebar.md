@@ -3,6 +3,9 @@
 ## Home
 - [[Home]]
 
+## Core Azure Services
+- [[Core Azure Services for Full Data Ingestion]]
+
 ## Azure Data Factory
 - [[ADF Definition]]
 - [[ADF Optimization]]
