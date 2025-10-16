@@ -44,6 +44,12 @@
 
 ## DevOps
 - [[DevOps]]
+- [[Terraform Core-Features]]
+- [[Terraform Modular]]
+- [[Terraform Modular-Template]]
+- [[Terraform Synapse]]
+- [[Terraform Template-Databricks]]
+
 
 ## Solution Architecture
 - [[Solution Architecture Azure Medallion Architecture]]
@@ -56,13 +62,6 @@
 
 ## Synapse
 - [[Synapse Definition]]
-
-## Terraform
-- [[Terraform Core-Features]]
-- [[Terraform Modular]]
-- [[Terraform Modular-Template]]
-- [[Terraform Synapse]]
-- [[Terraform Template-Databricks]]
 
 # Fabric BigData Wiki Navigation
 
