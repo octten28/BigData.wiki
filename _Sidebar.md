@@ -30,6 +30,9 @@
 - [[Data Engineering Fact and Dimension]]
 - [[Data Engineering Star Vs Snowflake]]
 
+## Data WareHouse
+- [[Data WareHouse]]
+
 ## Databricks
 - [[Databricks Core-Features]]
 - [[Databricks Key-Concepts]]
