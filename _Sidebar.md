@@ -40,9 +40,6 @@
 ## DevOps
 - [[DevOps]]
 
-## Fabric
-- [[Azure Fabric Defintion]]
-
 ## Solution Architecture
 - [[Solution Architecture Azure Medallion Architecture]]
 - [[Solution Architecture Common Data File Formats]]
@@ -63,3 +60,6 @@
 - [[Terraform Template-Databricks]]
 
 # Fabric BigData Wiki Navigation
+
+## Fabric
+- [[Azure Fabric Defintion]]
