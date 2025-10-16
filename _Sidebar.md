@@ -28,7 +28,7 @@
 
 ## Data Modeling
 - [[Dimension Modeling Fact and Dimension]]
-- [[Data Engineering Star Vs Snowflake]]
+- [[Dimension Modeling Star Vs Snowflake]]
 
 ## Data WareHouse
 - [[Data WareHouse]]
