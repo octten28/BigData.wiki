@@ -54,11 +54,3 @@ Sources:
 
 ---
 
-### 🧠 Strategic Fit for You
-
-Since you already run an Azure Medallion architecture:
-
-- Stick with it if you need **modular control**, **infra-level tuning**, and **resale-ready documentation** across services.
-- Consider Fabric if you want **simplified governance**, **real-time triggers (Reflex)**, and **unified analytics** with predictable pricing.
-
-Would you like a cost modeling worksheet or CU estimator tailored to your hybrid deployment and ingestion volume?
