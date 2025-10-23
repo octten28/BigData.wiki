@@ -43,4 +43,3 @@ Sources:
 
 ---
 
-Would you like a modular architecture diagram showing how these services map to your existing Azure Medallion setup and hybrid deployment goals?
