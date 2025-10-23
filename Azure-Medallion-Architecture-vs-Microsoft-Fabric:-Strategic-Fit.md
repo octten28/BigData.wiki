@@ -69,5 +69,3 @@ You don’t need to abandon your Azure Medallion setup. Instead, you can:
 - **Use Fabric’s Lakehouse and Dataflows** to augment or replace parts of your ETL
 - **Enable Reflex and Eventhouse** for real-time intelligence
 - **Keep Synapse and Data Factory** for heavy-duty processing if needed
-
-Would you like a migration checklist or hybrid architecture diagram showing how to layer Fabric on top of your existing Azure Medallion stack?
