@@ -71,7 +71,6 @@
 
 # Fabric BigData Wiki Navigation
 
-## Fabric
 - [[Azure Fabric Defintion]]
 - [[Core Components of Medallion Architecture in Fabric]]
 - [[Cost Comparison: Microsoft Fabric vs Azure Medallion Architecture]]
