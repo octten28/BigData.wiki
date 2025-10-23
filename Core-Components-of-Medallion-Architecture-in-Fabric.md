@@ -30,5 +30,4 @@ Gold | Business-ready, aggregated data | - Power BI (semantic modeling and dashb
 <li><strong>Git integration</strong>: Version control for notebooks, pipelines, and dataflows.</li>
 </ul>
 <hr>
-<p>Would you like a modular checklist or wiki scaffold for documenting this architecture across your Fabric workspace? I can help you build a resale-ready template or ingestion pipeline simulation next.</p>
 </body></html>
