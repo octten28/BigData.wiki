@@ -73,3 +73,8 @@
 
 ## Fabric
 - [[Azure Fabric Defintion]]
+- [[Core Components of Medallion Architecture in Fabric]]
+- [[Cost Comparison: Microsoft Fabric vs Azure Medallion Architecture]]
+- [[Full List of Microsoft Fabric Services]]
+- [[Azure Medallion Architecture vs Microsoft Fabric: Strategic Fit]]
+- [[Microsoft Fabric Services by Medallion Layer]]
