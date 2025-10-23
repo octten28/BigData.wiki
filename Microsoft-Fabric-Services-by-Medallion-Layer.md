@@ -33,5 +33,3 @@ Purpose: Aggregate and model data for reporting and decision-making
 - **Lakehouse (Gold zone)** – Final curated datasets for analytics
 
 ---
-
-Would you like this scaffolded into a GitHub Wiki or Markdown doc for your hybrid deployment playbook? I can also layer in your existing Azure Medallion setup for a side-by-side comparison.
